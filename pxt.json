@@ -1,0 +1,20 @@
+{
+    "name": "gamepadV4",
+    "version": "1.0.0",
+    "description": "Joystick and buttons of the DFRobot Gamepad V4.0 for micro:bit (DFR0536).",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "README.md",
+        "gamepadV4.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}
