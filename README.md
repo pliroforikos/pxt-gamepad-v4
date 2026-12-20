@@ -1,6 +1,19 @@
 # Gamepad V4
 
-MakeCode blocks for the joystick and buttons of the DFRobot Gamepad V4.0 for micro:bit (DFR0536).
+![Σχέδιο του Gamepad V4 με το joystick και τα κουμπιά A έως F](icon.png)
+
+Blocks του MakeCode για το joystick και τα κουμπιά του DFRobot Gamepad V4.0 για micro:bit (DFR0536).
+
+**Δημιουργός:** [Λέων Προκόπης](https://plarg.gr/about/), Καθηγητής Πληροφορικής
+
+**Περισσότερα για ρομποτική:** [plarg.gr/robotics](https://plarg.gr/robotics/)
+
+Ανεπίσημη επέκταση, δεν είναι της DFRobot.
+
+---
+
+MakeCode blocks for the joystick and buttons of the DFRobot Gamepad V4.0 for micro:bit (DFR0536),
+by [Leon Prokopis](https://plarg.gr/en/about/), IT teacher.
 This is an unofficial extension, not made by DFRobot.
 
 ## Use it

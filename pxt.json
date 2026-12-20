@@ -1,7 +1,7 @@
 {
     "name": "gamepadV4",
-    "version": "1.0.0",
-    "description": "Joystick and buttons of the DFRobot Gamepad V4.0 for micro:bit (DFR0536).",
+    "version": "1.0.1",
+    "description": "Joystick και κουμπιά του DFRobot Gamepad V4.0 για micro:bit. Δημιουργός: Λέων Προκόπης, Καθηγητής Πληροφορικής – plarg.gr/robotics",
     "license": "MIT",
     "dependencies": {
         "core": "*"
